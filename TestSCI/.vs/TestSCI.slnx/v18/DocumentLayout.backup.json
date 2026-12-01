@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\emper\\Desktop\\PruebaTecnica\\TestSCI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7055673D-D449-478B-8C92-C379198D3060}|TestSCI\\TestSCI.csproj|c:\\users\\emper\\desktop\\pruebatecnica\\testsci\\testsci\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7055673D-D449-478B-8C92-C379198D3060}|TestSCI\\TestSCI.csproj|solutionrelative:testsci\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7055673D-D449-478B-8C92-C379198D3060}|TestSCI\\TestSCI.csproj|c:\\users\\emper\\desktop\\pruebatecnica\\testsci\\testsci\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7055673D-D449-478B-8C92-C379198D3060}|TestSCI\\TestSCI.csproj|solutionrelative:testsci\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7055673D-D449-478B-8C92-C379198D3060}|TestSCI\\TestSCI.csproj|c:\\users\\emper\\desktop\\pruebatecnica\\testsci\\testsci\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7055673D-D449-478B-8C92-C379198D3060}|TestSCI\\TestSCI.csproj|solutionrelative:testsci\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7055673D-D449-478B-8C92-C379198D3060}|TestSCI\\TestSCI.csproj|c:\\users\\emper\\desktop\\pruebatecnica\\testsci\\testsci\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7055673D-D449-478B-8C92-C379198D3060}|TestSCI\\TestSCI.csproj|solutionrelative:testsci\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7055673D-D449-478B-8C92-C379198D3060}|TestSCI\\TestSCI.csproj|c:\\users\\emper\\desktop\\pruebatecnica\\testsci\\testsci\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7055673D-D449-478B-8C92-C379198D3060}|TestSCI\\TestSCI.csproj|solutionrelative:testsci\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7055673D-D449-478B-8C92-C379198D3060}|TestSCI\\TestSCI.csproj|c:\\users\\emper\\desktop\\pruebatecnica\\testsci\\testsci\\dtos\\productrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7055673D-D449-478B-8C92-C379198D3060}|TestSCI\\TestSCI.csproj|solutionrelative:testsci\\dtos\\productrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7055673D-D449-478B-8C92-C379198D3060}|TestSCI\\TestSCI.csproj|c:\\users\\emper\\desktop\\pruebatecnica\\testsci\\testsci\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7055673D-D449-478B-8C92-C379198D3060}|TestSCI\\TestSCI.csproj|solutionrelative:testsci\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\emper\\Desktop\\PruebaTecnica\\TestSCI\\TestSCI\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "TestSCI\\Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\emper\\Desktop\\PruebaTecnica\\TestSCI\\TestSCI\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "TestSCI\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T18:47:30.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\emper\\Desktop\\PruebaTecnica\\TestSCI\\TestSCI\\Repositories\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "TestSCI\\Repositories\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\emper\\Desktop\\PruebaTecnica\\TestSCI\\TestSCI\\Repositories\\IProductRepository.cs",
+              "RelativeToolTip": "TestSCI\\Repositories\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T18:42:50.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\emper\\Desktop\\PruebaTecnica\\TestSCI\\TestSCI\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "TestSCI\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\emper\\Desktop\\PruebaTecnica\\TestSCI\\TestSCI\\Models\\Product.cs",
+              "RelativeToolTip": "TestSCI\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T18:36:36.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\emper\\Desktop\\PruebaTecnica\\TestSCI\\TestSCI\\appsettings.json",
+              "RelativeDocumentMoniker": "TestSCI\\appsettings.json",
+              "ToolTip": "C:\\Users\\emper\\Desktop\\PruebaTecnica\\TestSCI\\TestSCI\\appsettings.json",
+              "RelativeToolTip": "TestSCI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-01T18:14:02.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\emper\\Desktop\\PruebaTecnica\\TestSCI\\TestSCI\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "TestSCI\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\emper\\Desktop\\PruebaTecnica\\TestSCI\\TestSCI\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "TestSCI\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T19:19:32.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductRequest.cs",
+              "DocumentMoniker": "C:\\Users\\emper\\Desktop\\PruebaTecnica\\TestSCI\\TestSCI\\Dtos\\ProductRequest.cs",
+              "RelativeDocumentMoniker": "TestSCI\\Dtos\\ProductRequest.cs",
+              "ToolTip": "C:\\Users\\emper\\Desktop\\PruebaTecnica\\TestSCI\\TestSCI\\Dtos\\ProductRequest.cs",
+              "RelativeToolTip": "TestSCI\\Dtos\\ProductRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T19:15:49.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\emper\\Desktop\\PruebaTecnica\\TestSCI\\TestSCI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "TestSCI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\emper\\Desktop\\PruebaTecnica\\TestSCI\\TestSCI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "TestSCI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-01T18:17:11.284Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

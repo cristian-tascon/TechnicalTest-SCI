@@ -1,0 +1,94 @@
+
+IF DB_ID(N'ProductsDb') IS NULL
+    CREATE DATABASE ProductsDb;
+GO
+USE ProductsDb;
+GO
+
+/* ---------- TABLE ---------- */
+IF OBJECT_ID(N'dbo.Products', N'U') IS NULL
+BEGIN
+    CREATE TABLE dbo.Products
+    (
+        Id          INT IDENTITY(1,1) NOT NULL CONSTRAINT PK_Products PRIMARY KEY,
+        Name        NVARCHAR(100)  NOT NULL,
+        Description NVARCHAR(500)  NULL,
+        Price       DECIMAL(18,2)  NOT NULL CONSTRAINT CK_Products_Price CHECK (Price >= 0),
+        CreatedDate DATETIME       NOT NULL CONSTRAINT DF_Products_CreatedDate DEFAULT (GETUTCDATE())
+    );
+END
+GO
+
+/* ---------- SP ---------- */
+CREATE OR ALTER PROCEDURE dbo.usp_Product_Create
+    @Name        NVARCHAR(100),
+    @Description NVARCHAR(500) = NULL,
+    @Price       DECIMAL(18,2)
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    INSERT INTO dbo.Products (Name, Description, Price)
+    VALUES (@Name, @Description, @Price);
+
+    SELECT CAST(SCOPE_IDENTITY() AS INT) AS Id;
+END
+GO
+
+/* ---------- READ (lista) ---------- */
+CREATE OR ALTER PROCEDURE dbo.usp_Product_GetAll
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    SELECT Id, Name, Description, Price, CreatedDate
+    FROM dbo.Products
+    ORDER BY Id;
+END
+GO
+
+/* ---------- READ (por Id) ---------- */
+CREATE OR ALTER PROCEDURE dbo.usp_Product_GetById
+    @Id INT
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    SELECT Id, Name, Description, Price, CreatedDate
+    FROM dbo.Products
+    WHERE Id = @Id;
+END
+GO
+
+/* ---------- UPDATE ---------- */
+CREATE OR ALTER PROCEDURE dbo.usp_Product_Update
+    @Id          INT,
+    @Name        NVARCHAR(100),
+    @Description NVARCHAR(500) = NULL,
+    @Price       DECIMAL(18,2)
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    UPDATE dbo.Products
+    SET Name = @Name,
+        Description = @Description,
+        Price = @Price
+    WHERE Id = @Id;
+
+    SELECT @@ROWCOUNT AS AffectedRows;
+END
+GO
+
+/* ---------- DELETE ---------- */
+CREATE OR ALTER PROCEDURE dbo.usp_Product_Delete
+    @Id INT
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    DELETE FROM dbo.Products WHERE Id = @Id;
+
+    SELECT @@ROWCOUNT AS AffectedRows;
+END
+GO
