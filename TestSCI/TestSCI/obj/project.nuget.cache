@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "txQ/pFsbTcA=",
+  "dgSpecHash": "YsqsdPO3zHE=",
   "success": true,
-  "projectFilePath": "C:\\Users\\emper\\Desktop\\PruebaTecnica\\TestSCI\\TestSCI\\TestSCI.csproj",
+  "projectFilePath": "C:\\Users\\emper\\Desktop\\TechnicalTest-SCI\\TestSCI\\TestSCI\\TestSCI.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\emper\\.nuget\\packages\\microsoft.bcl.cryptography\\10.0.15\\microsoft.bcl.cryptography.10.0.15.nupkg.sha512",
     "C:\\Users\\emper\\.nuget\\packages\\microsoft.data.sqlclient\\8.0.0\\microsoft.data.sqlclient.8.0.0.nupkg.sha512",

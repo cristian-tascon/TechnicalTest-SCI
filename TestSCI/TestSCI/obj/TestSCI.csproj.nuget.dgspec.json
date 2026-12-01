@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\emper\\Desktop\\PruebaTecnica\\TestSCI\\TestSCI\\TestSCI.csproj": {}
+    "C:\\Users\\emper\\Desktop\\TechnicalTest-SCI\\TestSCI\\TestSCI\\TestSCI.csproj": {}
   },
   "projects": {
-    "C:\\Users\\emper\\Desktop\\PruebaTecnica\\TestSCI\\TestSCI\\TestSCI.csproj": {
+    "C:\\Users\\emper\\Desktop\\TechnicalTest-SCI\\TestSCI\\TestSCI\\TestSCI.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\emper\\Desktop\\PruebaTecnica\\TestSCI\\TestSCI\\TestSCI.csproj",
+        "projectUniqueName": "C:\\Users\\emper\\Desktop\\TechnicalTest-SCI\\TestSCI\\TestSCI\\TestSCI.csproj",
         "projectName": "TestSCI",
-        "projectPath": "C:\\Users\\emper\\Desktop\\PruebaTecnica\\TestSCI\\TestSCI\\TestSCI.csproj",
+        "projectPath": "C:\\Users\\emper\\Desktop\\TechnicalTest-SCI\\TestSCI\\TestSCI\\TestSCI.csproj",
         "packagesPath": "C:\\Users\\emper\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\emper\\Desktop\\PruebaTecnica\\TestSCI\\TestSCI\\obj\\",
+        "outputPath": "C:\\Users\\emper\\Desktop\\TechnicalTest-SCI\\TestSCI\\TestSCI\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

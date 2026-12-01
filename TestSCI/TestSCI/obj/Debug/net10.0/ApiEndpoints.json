@@ -166,22 +166,42 @@
     ]
   },
   {
-    "ContainingType": "TestSCI.Controllers.WeatherForecastController",
+    "ContainingType": "TestSCI.Controllers.WeatherController",
     "Method": "Get",
-    "RelativePath": "WeatherForecast",
+    "RelativePath": "api/Weather",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
-    "Parameters": [],
+    "Parameters": [
+      {
+        "Name": "city",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.IEnumerable\u00601[[TestSCI.WeatherForecast, TestSCI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "TestSCI.Dtos.WeatherDto",
         "MediaTypes": [
           "text/plain",
           "application/json",
           "text/json"
         ],
         "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      },
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 502
       }
     ]
   }

@@ -11,7 +11,7 @@ namespace TestSCI.Repositories
         public ProductRepository(IConfiguration configuration)
         {
             _connectionString = configuration.GetConnectionString("DefaultConnection")
-                ?? throw new InvalidOperationException("Falta la cadena de conexión 'DefaultConnection'.");
+                ?? throw new InvalidOperationException("The connection string is missing. 'DefaultConnection'.");
         }
 
         public async Task<IReadOnlyList<Product>> GetAllAsync(CancellationToken ct = default)

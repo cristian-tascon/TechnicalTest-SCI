@@ -290,10 +290,20 @@
         }
       }
     },
-    "/WeatherForecast": {
+    "/api/Weather": {
       "get": {
         "tags": [
-          "WeatherForecast"
+          "Weather"
+        ],
+        "parameters": [
+          {
+            "name": "city",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
         ],
         "responses": {
           "200": {
@@ -301,29 +311,43 @@
             "content": {
               "text/plain": {
                 "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/WeatherForecast"
-                  }
+                  "$ref": "#/components/schemas/WeatherDto"
                 }
               },
               "application/json": {
                 "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/WeatherForecast"
-                  }
+                  "$ref": "#/components/schemas/WeatherDto"
                 }
               },
               "text/json": {
                 "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/WeatherForecast"
-                  }
+                  "$ref": "#/components/schemas/WeatherDto"
                 }
               }
             }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "502": {
+            "description": "Bad Gateway"
           }
         }
       }
@@ -410,25 +434,44 @@
         },
         "additionalProperties": false
       },
-      "WeatherForecast": {
+      "WeatherDto": {
         "type": "object",
         "properties": {
-          "date": {
+          "city": {
             "type": "string",
-            "format": "date"
+            "nullable": true
           },
-          "temperatureC": {
+          "country": {
+            "type": "string",
+            "nullable": true
+          },
+          "latitude": {
+            "type": "number",
+            "format": "double"
+          },
+          "longitude": {
+            "type": "number",
+            "format": "double"
+          },
+          "temperatureCelsius": {
+            "type": "number",
+            "format": "double"
+          },
+          "humidityPercent": {
             "type": "integer",
             "format": "int32"
           },
-          "temperatureF": {
-            "type": "integer",
-            "format": "int32",
-            "readOnly": true
+          "windSpeedKmh": {
+            "type": "number",
+            "format": "double"
           },
-          "summary": {
+          "condition": {
             "type": "string",
             "nullable": true
+          },
+          "observedAt": {
+            "type": "string",
+            "format": "date-time"
           }
         },
         "additionalProperties": false
@@ -440,7 +483,7 @@
       "name": "Products"
     },
     {
-      "name": "WeatherForecast"
+      "name": "Weather"
     }
   ]
 }

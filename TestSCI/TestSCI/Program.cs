@@ -1,4 +1,5 @@
 using TestSCI.Repositories;
+using TestSCI.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -10,6 +11,11 @@ builder.Services.AddSwaggerGen();
 
 
 builder.Services.AddScoped<IProductRepository, ProductRepository>();
+
+builder.Services.AddHttpClient<IWeatherService, WeatherService>(client =>
+{
+    client.Timeout = TimeSpan.FromSeconds(10);
+});
 
 
 var app = builder.Build();
